@@ -36,6 +36,8 @@ migrate_working_dir/
 .agents/
 AGENTS.md
 blueprint/
+assignment.md
+GEMINI.md
 
 # Symbolication related
 app.*.symbols

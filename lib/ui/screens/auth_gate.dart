@@ -40,3 +40,5 @@ class AuthGate extends ConsumerWidget {
     return const ParentDashboardScreen();
   }
 }
+
+// Dec focus on: UI/ make it look a bit more presentable.
